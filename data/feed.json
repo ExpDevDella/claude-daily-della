@@ -1,7 +1,7 @@
 {
-  "issue": 192,
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T16:30:42.809381-03:00",
+  "issue": 193,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:53:51.684324-03:00",
   "items": [
     {
       "id": "f9730375d00b",
@@ -95,6 +95,16 @@
       "published": "2026-09-03T00:00:00+00:00"
     },
     {
+      "id": "00cd77dc8378",
+      "title": "I Run a Media Company With 13 Bots and Claude. Here's the Org Chart.",
+      "summary": "Sixteen bots, nine routines, four Claude seats and one rule: drafts only. The full operating system for running a startup with Grok Bot and Claude.",
+      "url": "https://www.the-ai-corner.com/p/run-your-company-grok-bot-claude-ai-operating-system",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-11-28T20:29:47+00:00"
+    },
+    {
       "id": "8e9ae85d9248",
       "title": "Why We Invested in Roma, the To-Do List for Your AI Agents",
       "summary": "One list for Claude, ChatGPT, Grok and your team, from the founders who sold Loom to Dropbox and Senic to Gira.",
@@ -113,16 +123,6 @@
       "category": "Dica",
       "weight": 7,
       "published": "2026-11-24T15:14:54+00:00"
-    },
-    {
-      "id": "b4ec1efee252",
-      "title": "The Post-AGI Kit: DeepMind’s 4 Roads to Superintelligence, a 10x Compute Model and 12 Claude Prompts",
-      "summary": "A cost-curve model, 16 signals and 4 scenario plays built on DeepMind&#8217;s new report. Find the month each of your workflows flips to AI.",
-      "url": "https://www.the-ai-corner.com/p/what-comes-after-agi-deepmind-superintelligence-kit-2026",
-      "source": "The AI Corner",
-      "category": "Hack",
-      "weight": 7,
-      "published": "2026-11-22T15:08:19+00:00"
     }
   ]
 }
