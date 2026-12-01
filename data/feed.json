@@ -1,7 +1,7 @@
 {
-  "issue": 193,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T16:53:51.684324-03:00",
+  "issue": 194,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:56:55.965307-03:00",
   "items": [
     {
       "id": "f9730375d00b",
@@ -105,24 +105,24 @@
       "published": "2026-11-28T20:29:47+00:00"
     },
     {
-      "id": "8e9ae85d9248",
-      "title": "Why We Invested in Roma, the To-Do List for Your AI Agents",
-      "summary": "One list for Claude, ChatGPT, Grok and your team, from the founders who sold Loom to Dropbox and Senic to Gira.",
-      "url": "https://www.the-ai-corner.com/p/why-we-invested-in-roma-yc-f26-ai-agents-todo-list",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-11-25T17:52:46+00:00"
+      "id": "b8608d772abc",
+      "title": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update…",
+      "summary": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update section",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/8ac802cb7281d4c044b40ead5e0dc749b05221d2",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-11-14T04:03:39+00:00"
     },
     {
-      "id": "a377b740877c",
-      "title": "The FDE Math: How AI Startups Turn Forward Deployed Engineers Into Product Margin",
-      "summary": "Microsoft, AWS, OpenAI and Anthropic put billions in 2026 behind engineers who work inside customer offices. Here is the pricing ladder and the build-back ledger that decide whether your FDE team comp",
-      "url": "https://www.the-ai-corner.com/p/forward-deployed-engineer-math-ai-startups",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-11-24T15:14:54+00:00"
+      "id": "473c2337ae32",
+      "title": "Merge PR #70: Add Satori to 2026 Claude Skills & Prompting Docs",
+      "summary": "Merge PR #70: Add Satori to 2026 Claude Skills & Prompting Docs",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/f0c14d0b72f97d8351f44a42293585c5a1abe50b",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Plugin",
+      "weight": 5,
+      "published": "2026-11-14T04:03:38+00:00"
     }
   ]
 }
