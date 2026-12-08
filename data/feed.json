@@ -1,7 +1,7 @@
 {
-  "issue": 199,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T16:50:44.777745-03:00",
+  "issue": 200,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T22:13:10.250961-03:00",
   "items": [
     {
       "id": "f9730375d00b",
@@ -95,24 +95,14 @@
       "published": "2026-11-28T20:29:47+00:00"
     },
     {
-      "id": "4f64ed5b5ce8",
-      "title": "Add resource: Caliper (#3874)",
-      "summary": "Add resource: Caliper (#3874) Category: Skills Author: Emrick Donadei From issue: #2162 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/4a972416aba8990f7942c6ee2d110ab9beb60753",
-      "source": "GitHub - Awesome Claude Code",
-      "category": "Plugin",
-      "weight": 6,
-      "published": "2026-12-04T22:52:27+00:00"
-    },
-    {
-      "id": "fa9c3391d402",
-      "title": "Add resource: claude-dnd-skill (#3873)",
-      "summary": "Add resource: claude-dnd-skill (#3873) Category: Skills Author: Bobby-Gray From issue: #1984 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/c132bc84dc58756b0131a33d4c8ebaffe04bd517",
-      "source": "GitHub - Awesome Claude Code",
-      "category": "Plugin",
-      "weight": 6,
-      "published": "2026-12-04T22:40:22+00:00"
+      "id": "8e9ae85d9248",
+      "title": "Why We Invested in Roma, the To-Do List for Your AI Agents",
+      "summary": "One list for Claude, ChatGPT, Grok and your team, from the founders who sold Loom to Dropbox and Senic to Gira.",
+      "url": "https://www.the-ai-corner.com/p/why-we-invested-in-roma-yc-f26-ai-agents-todo-list",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-11-25T17:52:46+00:00"
     },
     {
       "id": "ea8d24e49704",
@@ -123,6 +113,16 @@
       "category": "Novidade",
       "weight": 5,
       "published": "2026-11-14T04:23:22+00:00"
+    },
+    {
+      "id": "b8608d772abc",
+      "title": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update…",
+      "summary": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update section",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/8ac802cb7281d4c044b40ead5e0dc749b05221d2",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-11-14T04:03:39+00:00"
     }
   ]
 }
