@@ -1,7 +1,7 @@
 {
-  "issue": 200,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T22:13:10.250961-03:00",
+  "issue": 201,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:03:20.488761-03:00",
   "items": [
     {
       "id": "f9730375d00b",
@@ -75,6 +75,16 @@
       "published": "2026-09-07T00:00:00+00:00"
     },
     {
+      "id": "b48349b08823",
+      "title": "AI Labs Just Shortened the Quantum Clock. Here Is the 8-Step Post-Quantum Playbook to Run Before Chrome’s March 15 Cutoff",
+      "summary": "Chrome plans to stop trusting P-256 certificate authorities on March 15, 2027. Get the 8-step post-quantum migration playbook, commands, 10 Claude prompts and a 90-day plan.",
+      "url": "https://www.the-ai-corner.com/p/post-quantum-migration-playbook-2027",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-08T18:06:29+00:00"
+    },
+    {
       "id": "db1bba90bfc4",
       "title": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
       "summary": "Deepfake CEOs and AI-found bugs hit companies in 2026. Get the free 10-minute checklist, plus the 30-day playbook with tool prices and 12 Claude prompts.",
@@ -93,16 +103,6 @@
       "category": "Dica",
       "weight": 7,
       "published": "2026-11-28T20:29:47+00:00"
-    },
-    {
-      "id": "8e9ae85d9248",
-      "title": "Why We Invested in Roma, the To-Do List for Your AI Agents",
-      "summary": "One list for Claude, ChatGPT, Grok and your team, from the founders who sold Loom to Dropbox and Senic to Gira.",
-      "url": "https://www.the-ai-corner.com/p/why-we-invested-in-roma-yc-f26-ai-agents-todo-list",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-11-25T17:52:46+00:00"
     },
     {
       "id": "ea8d24e49704",

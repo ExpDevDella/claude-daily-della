@@ -1,0 +1,128 @@
+{
+  "issue": 200,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T22:13:10.250961-03:00",
+  "items": [
+    {
+      "id": "f9730375d00b",
+      "title": "What we make of this moment, will make this moment.",
+      "summary": "What we* make of this moment, will make this moment. *a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and…",
+      "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-11-19T15:02:49+00:00",
+      "featured": true
+    },
+    {
+      "id": "cb4e42d4d067",
+      "title": "Inside Anthropic's molecular biology lab",
+      "summary": "Some of the biggest discoveries in biology started with someone noticing something strange in one of the many molecular machines found in nature. We’re introducing a new molecular biology research group and lab at Anthropic to see if…",
+      "url": "https://www.youtube.com/watch?v=DdCEmlAydcw",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-09-23T18:01:32+00:00"
+    },
+    {
+      "id": "9dea0c491979",
+      "title": "Introducing Claude Fable 5.1",
+      "summary": "Claude Fable 5.1 is the latest upgrade to our most capable class of models. It excels at complex, long-running tasks, and its research capabilities offer an early glimpse of how AI will contribute to scientific progress. It excels at…",
+      "url": "https://www.youtube.com/watch?v=ROF2Nv_KjOM",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-09-01T18:02:31+00:00"
+    },
+    {
+      "id": "ada1c8bcdd0c",
+      "title": "Merge origin/v2/main (597a263e, with #5758) into v2/chore/5759-gate-s…",
+      "summary": "Merge origin/v2/main (597a263e, with #5758) into v2/chore/5759-gate-scope-and-coverage docs/quality-gate.md: keeps &quot;The lease covers `local:gate` and `local:gate:draft` only.&quot; followed by #5758's &quot;### Lease slots&quot;…",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/5d7b27e8cce8198d6bdedb944693a48b01bc5995",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "MCP",
+      "weight": 8,
+      "published": "2026-12-05T06:41:25+00:00"
+    },
+    {
+      "id": "3a2366f5c3fe",
+      "title": "Claude Fable 5.2 API Migration from Fable 5.1",
+      "summary": "Switch the Claude API model ID to claude-fable-5-2 and test preserved thinking, token budgets, tool compatibility, and rate limits before you roll it out.",
+      "url": "https://claudeai.dev/blog/claude-fable-52-api-migration/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9fe26e7c528e",
+      "title": "Claude Opus 5.5 Use Cases: 3D Games, Interactive Books, and GPT-6.1 Sol",
+      "summary": "Explore real Claude Opus 5.5 community projects, from procedural 3D games to animated books, and compare its creative workflow with GPT-6.1 Sol.",
+      "url": "https://claudeai.dev/blog/claude-opus-55-use-cases-gpt-61-sol/",
+      "source": "claudeai.dev Blog",
+      "category": "Hack",
+      "weight": 8,
+      "published": "2026-10-07T00:00:00+00:00"
+    },
+    {
+      "id": "44bdde4c5058",
+      "title": "GPT-6 Astra Review: Pricing, Features, Community Feedback, and Claude vs Gemini",
+      "summary": "GPT-6 Astra is OpenAI's new flagship for coding, computer use, research, and long-running agents. Here is what changed and how it compares with Claude and Gemini.",
+      "url": "https://claudeai.dev/blog/gpt-6-astra-vs-claude-gemini/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-09-07T00:00:00+00:00"
+    },
+    {
+      "id": "db1bba90bfc4",
+      "title": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
+      "summary": "Deepfake CEOs and AI-found bugs hit companies in 2026. Get the free 10-minute checklist, plus the 30-day playbook with tool prices and 12 Claude prompts.",
+      "url": "https://www.the-ai-corner.com/p/ai-cybersecurity-playbook-startups",
+      "source": "The AI Corner",
+      "category": "Hack",
+      "weight": 7,
+      "published": "2026-12-05T09:51:27+00:00"
+    },
+    {
+      "id": "00cd77dc8378",
+      "title": "I Run a Media Company With 13 Bots and Claude. Here's the Org Chart.",
+      "summary": "Sixteen bots, nine routines, four Claude seats and one rule: drafts only. The full operating system for running a startup with Grok Bot and Claude.",
+      "url": "https://www.the-ai-corner.com/p/run-your-company-grok-bot-claude-ai-operating-system",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-11-28T20:29:47+00:00"
+    },
+    {
+      "id": "8e9ae85d9248",
+      "title": "Why We Invested in Roma, the To-Do List for Your AI Agents",
+      "summary": "One list for Claude, ChatGPT, Grok and your team, from the founders who sold Loom to Dropbox and Senic to Gira.",
+      "url": "https://www.the-ai-corner.com/p/why-we-invested-in-roma-yc-f26-ai-agents-todo-list",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-11-25T17:52:46+00:00"
+    },
+    {
+      "id": "ea8d24e49704",
+      "title": "docs: 2026-11 更新——补录最新模型与官方提示指南",
+      "summary": "docs: 2026-11 更新——补录最新模型与官方提示指南 依据各家官方文档与公告（核对日期 2026-11-14）补充 9–11 月发布的模型、接口变化与对写提示词的影响，保留原有内容。 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/c9cac9ec7bd71bfa1d1ea3f9e94bd5dc1e348682",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-11-14T04:23:22+00:00"
+    },
+    {
+      "id": "b8608d772abc",
+      "title": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update…",
+      "summary": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update section",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/8ac802cb7281d4c044b40ead5e0dc749b05221d2",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-11-14T04:03:39+00:00"
+    }
+  ]
+}
