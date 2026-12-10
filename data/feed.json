@@ -1,7 +1,7 @@
 {
-  "issue": 201,
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T20:03:20.488761-03:00",
+  "issue": 202,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:21:05.586753-03:00",
   "items": [
     {
       "id": "f9730375d00b",
@@ -115,14 +115,14 @@
       "published": "2026-11-14T04:23:22+00:00"
     },
     {
-      "id": "b8608d772abc",
-      "title": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update…",
-      "summary": "Merge PR #71: Add Most Capable Agent System Prompt to the 2026 Update section",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/8ac802cb7281d4c044b40ead5e0dc749b05221d2",
+      "id": "473c2337ae32",
+      "title": "Merge PR #70: Add Satori to 2026 Claude Skills & Prompting Docs",
+      "summary": "Merge PR #70: Add Satori to 2026 Claude Skills & Prompting Docs",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/f0c14d0b72f97d8351f44a42293585c5a1abe50b",
       "source": "GitHub - Awesome Claude Prompts",
-      "category": "Novidade",
+      "category": "Plugin",
       "weight": 5,
-      "published": "2026-11-14T04:03:39+00:00"
+      "published": "2026-11-14T04:03:38+00:00"
     }
   ]
 }
