@@ -1,7 +1,7 @@
 {
-  "issue": 202,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T23:21:05.586753-03:00",
+  "issue": 203,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T02:13:42.213938-03:00",
   "items": [
     {
       "id": "f9730375d00b",
@@ -45,6 +45,16 @@
       "published": "2026-12-05T06:41:25+00:00"
     },
     {
+      "id": "9714e8d0b40a",
+      "title": "MiniMax M4 Review: Pricing, Coding Benchmarks, and How It Compares with Claude",
+      "summary": "MiniMax M4 brings a 1M-token context and low API prices to coding agents. We examine its benchmarks, open-weight status, community feedback, and practical trade-offs against Claude.",
+      "url": "https://claudeai.dev/blog/minimax-m4-coding-agents/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
       "id": "3a2366f5c3fe",
       "title": "Claude Fable 5.2 API Migration from Fable 5.1",
       "summary": "Switch the Claude API model ID to claude-fable-5-2 and test preserved thinking, token budgets, tool compatibility, and rate limits before you roll it out.",
@@ -63,16 +73,6 @@
       "category": "Hack",
       "weight": 8,
       "published": "2026-10-07T00:00:00+00:00"
-    },
-    {
-      "id": "44bdde4c5058",
-      "title": "GPT-6 Astra Review: Pricing, Features, Community Feedback, and Claude vs Gemini",
-      "summary": "GPT-6 Astra is OpenAI's new flagship for coding, computer use, research, and long-running agents. Here is what changed and how it compares with Claude and Gemini.",
-      "url": "https://claudeai.dev/blog/gpt-6-astra-vs-claude-gemini/",
-      "source": "claudeai.dev Blog",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-09-07T00:00:00+00:00"
     },
     {
       "id": "b48349b08823",
@@ -105,24 +105,24 @@
       "published": "2026-11-28T20:29:47+00:00"
     },
     {
-      "id": "ea8d24e49704",
-      "title": "docs: 2026-11 更新——补录最新模型与官方提示指南",
-      "summary": "docs: 2026-11 更新——补录最新模型与官方提示指南 依据各家官方文档与公告（核对日期 2026-11-14）补充 9–11 月发布的模型、接口变化与对写提示词的影响，保留原有内容。 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/c9cac9ec7bd71bfa1d1ea3f9e94bd5dc1e348682",
+      "id": "dfb4bf4caa9e",
+      "title": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91)",
+      "summary": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91) Merged manually: resolved conflict with main. Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2da45d4d3d86f9dbff8b034f4545f4288a24f9b1",
       "source": "GitHub - Awesome Claude Prompts",
       "category": "Novidade",
       "weight": 5,
-      "published": "2026-11-14T04:23:22+00:00"
+      "published": "2026-12-11T04:07:22+00:00"
     },
     {
-      "id": "473c2337ae32",
-      "title": "Merge PR #70: Add Satori to 2026 Claude Skills & Prompting Docs",
-      "summary": "Merge PR #70: Add Satori to 2026 Claude Skills & Prompting Docs",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/f0c14d0b72f97d8351f44a42293585c5a1abe50b",
+      "id": "1a4dd32720b0",
+      "title": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "summary": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2de1cc0ef551a495c0680bb1c6de15513068f953",
       "source": "GitHub - Awesome Claude Prompts",
-      "category": "Plugin",
+      "category": "Dica",
       "weight": 5,
-      "published": "2026-11-14T04:03:38+00:00"
+      "published": "2026-12-11T04:01:08+00:00"
     }
   ]
 }
