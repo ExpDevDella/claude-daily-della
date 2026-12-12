@@ -1,48 +1,38 @@
 {
-  "issue": 203,
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T02:13:42.213938-03:00",
+  "issue": 204,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T02:01:54.717046-03:00",
   "items": [
     {
-      "id": "f9730375d00b",
-      "title": "What we make of this moment, will make this moment.",
-      "summary": "What we* make of this moment, will make this moment. *a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and…",
-      "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
-      "source": "YouTube - Anthropic",
-      "category": "Video",
-      "weight": 9,
-      "published": "2026-11-19T15:02:49+00:00",
+      "id": "d81ee86d276a",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T06:35:21+00:00",
       "featured": true
     },
     {
-      "id": "cb4e42d4d067",
-      "title": "Inside Anthropic's molecular biology lab",
-      "summary": "Some of the biggest discoveries in biology started with someone noticing something strange in one of the many molecular machines found in nature. We’re introducing a new molecular biology research group and lab at Anthropic to see if…",
-      "url": "https://www.youtube.com/watch?v=DdCEmlAydcw",
-      "source": "YouTube - Anthropic",
-      "category": "Video",
-      "weight": 9,
-      "published": "2026-09-23T18:01:32+00:00"
-    },
-    {
-      "id": "9dea0c491979",
-      "title": "Introducing Claude Fable 5.1",
-      "summary": "Claude Fable 5.1 is the latest upgrade to our most capable class of models. It excels at complex, long-running tasks, and its research capabilities offer an early glimpse of how AI will contribute to scientific progress. It excels at…",
-      "url": "https://www.youtube.com/watch?v=ROF2Nv_KjOM",
-      "source": "YouTube - Anthropic",
-      "category": "Video",
-      "weight": 9,
-      "published": "2026-09-01T18:02:31+00:00"
-    },
-    {
-      "id": "ada1c8bcdd0c",
-      "title": "Merge origin/v2/main (597a263e, with #5758) into v2/chore/5759-gate-s…",
-      "summary": "Merge origin/v2/main (597a263e, with #5758) into v2/chore/5759-gate-scope-and-coverage docs/quality-gate.md: keeps &quot;The lease covers `local:gate` and `local:gate:draft` only.&quot; followed by #5758's &quot;### Lease slots&quot;…",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/5d7b27e8cce8198d6bdedb944693a48b01bc5995",
+      "id": "a5587d99b0e7",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5",
       "source": "GitHub - Anthropic MCP Servers",
-      "category": "MCP",
+      "category": "Novidade",
       "weight": 8,
-      "published": "2026-12-05T06:41:25+00:00"
+      "published": "2026-12-11T05:44:18+00:00"
+    },
+    {
+      "id": "6b7fc7d2231d",
+      "title": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1",
+      "summary": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:40:57+00:00"
     },
     {
       "id": "9714e8d0b40a",
@@ -75,6 +65,16 @@
       "published": "2026-10-07T00:00:00+00:00"
     },
     {
+      "id": "2f2087157593",
+      "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
+      "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
+      "url": "https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-11T22:50:53+00:00"
+    },
+    {
       "id": "b48349b08823",
       "title": "AI Labs Just Shortened the Quantum Clock. Here Is the 8-Step Post-Quantum Playbook to Run Before Chrome’s March 15 Cutoff",
       "summary": "Chrome plans to stop trusting P-256 certificate authorities on March 15, 2027. Get the 8-step post-quantum migration playbook, commands, 10 Claude prompts and a 90-day plan.",
@@ -85,24 +85,24 @@
       "published": "2026-12-08T18:06:29+00:00"
     },
     {
-      "id": "db1bba90bfc4",
-      "title": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
-      "summary": "Deepfake CEOs and AI-found bugs hit companies in 2026. Get the free 10-minute checklist, plus the 30-day playbook with tool prices and 12 Claude prompts.",
-      "url": "https://www.the-ai-corner.com/p/ai-cybersecurity-playbook-startups",
-      "source": "The AI Corner",
-      "category": "Hack",
-      "weight": 7,
-      "published": "2026-12-05T09:51:27+00:00"
+      "id": "f96382bc0555",
+      "title": "Add resource: Golang specialist (#3972)",
+      "summary": "Add resource: Golang specialist (#3972) Category: Skills Author: Samuel Berthe From issue: #1250 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/7f7a38b3e2f7f7238a699336164da4f6e8a04c92",
+      "source": "GitHub - Awesome Claude Code",
+      "category": "Plugin",
+      "weight": 6,
+      "published": "2026-12-12T00:07:12+00:00"
     },
     {
-      "id": "00cd77dc8378",
-      "title": "I Run a Media Company With 13 Bots and Claude. Here's the Org Chart.",
-      "summary": "Sixteen bots, nine routines, four Claude seats and one rule: drafts only. The full operating system for running a startup with Grok Bot and Claude.",
-      "url": "https://www.the-ai-corner.com/p/run-your-company-grok-bot-claude-ai-operating-system",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-11-28T20:29:47+00:00"
+      "id": "06909bccbbb1",
+      "title": "Add resource: claude-reflect (#3971)",
+      "summary": "Add resource: claude-reflect (#3971) Category: Memory & Context Persistence Author: Bayram Annakov From issue: #438 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/776ceed9f322e7f4889742d5fe47b454307f69a2",
+      "source": "GitHub - Awesome Claude Code",
+      "category": "Plugin",
+      "weight": 6,
+      "published": "2026-12-11T23:34:32+00:00"
     },
     {
       "id": "dfb4bf4caa9e",
