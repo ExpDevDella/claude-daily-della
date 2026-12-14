@@ -1,7 +1,7 @@
 {
-  "issue": 205,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T00:53:03.044391-03:00",
+  "issue": 206,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:10:49.322472-03:00",
   "items": [
     {
       "id": "f769d315430a",
@@ -25,34 +25,14 @@
       "published": "2026-12-11T14:41:51+00:00"
     },
     {
-      "id": "d81ee86d276a",
-      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up",
-      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397",
-      "source": "GitHub - Anthropic MCP Servers",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-11T06:35:21+00:00"
-    },
-    {
-      "id": "a5587d99b0e7",
-      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2",
-      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5",
-      "source": "GitHub - Anthropic MCP Servers",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-11T05:44:18+00:00"
-    },
-    {
-      "id": "6b7fc7d2231d",
-      "title": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1",
-      "summary": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618",
-      "source": "GitHub - Anthropic MCP Servers",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-11T05:40:57+00:00"
+      "id": "f9730375d00b",
+      "title": "What we make of this moment, will make this moment.",
+      "summary": "What we* make of this moment, will make this moment. *a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and…",
+      "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-11-19T15:02:49+00:00"
     },
     {
       "id": "bf4a6b341ac2",
@@ -85,36 +65,6 @@
       "published": "2026-11-15T04:23:37+00:00"
     },
     {
-      "id": "2f2087157593",
-      "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
-      "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
-      "url": "https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-12-11T22:50:53+00:00"
-    },
-    {
-      "id": "f96382bc0555",
-      "title": "Add resource: Golang specialist (#3972)",
-      "summary": "Add resource: Golang specialist (#3972) Category: Skills Author: Samuel Berthe From issue: #1250 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/7f7a38b3e2f7f7238a699336164da4f6e8a04c92",
-      "source": "GitHub - Awesome Claude Code",
-      "category": "Plugin",
-      "weight": 6,
-      "published": "2026-12-12T00:07:12+00:00"
-    },
-    {
-      "id": "06909bccbbb1",
-      "title": "Add resource: claude-reflect (#3971)",
-      "summary": "Add resource: claude-reflect (#3971) Category: Memory & Context Persistence Author: Bayram Annakov From issue: #438 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/776ceed9f322e7f4889742d5fe47b454307f69a2",
-      "source": "GitHub - Awesome Claude Code",
-      "category": "Plugin",
-      "weight": 6,
-      "published": "2026-12-11T23:34:32+00:00"
-    },
-    {
       "id": "92b59d74470b",
       "title": "Tftjs: Claude apps, the Wrap app, the Limits of Vibe coding, Trinity football is over, and the usual Social Media Posts",
       "summary": "I asked the librarian if they had books on paranoia, and she said, &#8220;They&#8217;re right behind you!&#8221; (rimshot)",
@@ -123,6 +73,56 @@
       "category": "Hack",
       "weight": 6,
       "published": "2026-11-29T23:25:15+00:00"
+    },
+    {
+      "id": "04882ff671aa",
+      "title": "Tales from the jar side: Claude Duet, JetBrains Air, a real Python, and the usual Social Media Posts",
+      "summary": "English is weird: read and lead rhyme, and read and lead rhyme, but read and lead don't rhyme, and neither do read and lead. (rimshot)",
+      "url": "https://kenkousen.substack.com/p/tales-from-the-jar-side-claude-duet",
+      "source": "Ken Kousen - Tales from the jar side",
+      "category": "Hack",
+      "weight": 6,
+      "published": "2026-10-26T01:21:02+00:00"
+    },
+    {
+      "id": "937b1217cedc",
+      "title": "Tales from the jar side: New video about Claude Code with any model, Some stats about my job, and the usual Social Media gags",
+      "summary": "Most puns make me numb, but math puns make me number. (rimshot)",
+      "url": "https://kenkousen.substack.com/p/tales-from-the-jar-side-new-video",
+      "source": "Ken Kousen - Tales from the jar side",
+      "category": "Novidade",
+      "weight": 6,
+      "published": "2026-09-27T22:21:55+00:00"
+    },
+    {
+      "id": "6d034fb1e01e",
+      "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD",
+      "summary": "Article URL: https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/ Comments URL: https://news.ycombinator.com/item?id=50816010 Points: 22 # Comments: 1",
+      "url": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
+      "source": "Hacker News - Claude",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-12-08T23:05:24+00:00"
+    },
+    {
+      "id": "c072d34be0d3",
+      "title": "Moonshot Routed User Requests Through Claude, Anthropic Says",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says Comments URL: https://news.ycombinator.com/item?id=49647951 Points: 4 # Comments: 1",
+      "url": "https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says",
+      "source": "Hacker News - Claude",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-09-10T18:07:08+00:00"
+    },
+    {
+      "id": "f7d9dd9a8831",
+      "title": "I made a free MCP server so your Claude can read Claude/Anthropic news and RAG",
+      "summary": "Article URL: https://claudenews.online Comments URL: https://news.ycombinator.com/item?id=48630389 Points: 3 # Comments: 0",
+      "url": "https://claudenews.online",
+      "source": "Hacker News - Claude",
+      "category": "MCP",
+      "weight": 5,
+      "published": "2026-06-22T14:11:53+00:00"
     }
   ]
 }

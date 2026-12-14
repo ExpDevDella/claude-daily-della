@@ -1,0 +1,128 @@
+{
+  "issue": 205,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:53:03.044391-03:00",
+  "items": [
+    {
+      "id": "f769d315430a",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to…",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-11T14:44:44+00:00",
+      "featured": true
+    },
+    {
+      "id": "370056f87e28",
+      "title": "Inside Anthropic: Our new podcast",
+      "summary": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll…",
+      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-11T14:41:51+00:00"
+    },
+    {
+      "id": "d81ee86d276a",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T06:35:21+00:00"
+    },
+    {
+      "id": "a5587d99b0e7",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:44:18+00:00"
+    },
+    {
+      "id": "6b7fc7d2231d",
+      "title": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1",
+      "summary": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:40:57+00:00"
+    },
+    {
+      "id": "bf4a6b341ac2",
+      "title": "6 projects anyone can make with Claude Code",
+      "summary": "The free recipes with download links & the exact prompts (without any coding)",
+      "url": "https://ruben.substack.com/p/6-projects-anyone-can-make-with-claude",
+      "source": "Ruben Hassid - How to AI",
+      "category": "Dica",
+      "weight": 8,
+      "published": "2026-12-09T09:06:21+00:00"
+    },
+    {
+      "id": "677bdcd9559f",
+      "title": "Make a Vox-style map video with Claude.",
+      "summary": "Copy paste the exact prompt in Opus 5.5",
+      "url": "https://ruben.substack.com/p/make-a-vox-style-map-video-with-claude",
+      "source": "Ruben Hassid - How to AI",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-11-25T09:13:25+00:00"
+    },
+    {
+      "id": "6f13afca4c58",
+      "title": "4 prompts to erase your data from people-search sites",
+      "summary": "Paste into Claude or ChatGPT, in order, in the same chat.",
+      "url": "https://ruben.substack.com/p/4-prompts-to-erase-your-data-from",
+      "source": "Ruben Hassid - How to AI",
+      "category": "Dica",
+      "weight": 8,
+      "published": "2026-11-15T04:23:37+00:00"
+    },
+    {
+      "id": "2f2087157593",
+      "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
+      "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
+      "url": "https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-11T22:50:53+00:00"
+    },
+    {
+      "id": "f96382bc0555",
+      "title": "Add resource: Golang specialist (#3972)",
+      "summary": "Add resource: Golang specialist (#3972) Category: Skills Author: Samuel Berthe From issue: #1250 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/7f7a38b3e2f7f7238a699336164da4f6e8a04c92",
+      "source": "GitHub - Awesome Claude Code",
+      "category": "Plugin",
+      "weight": 6,
+      "published": "2026-12-12T00:07:12+00:00"
+    },
+    {
+      "id": "06909bccbbb1",
+      "title": "Add resource: claude-reflect (#3971)",
+      "summary": "Add resource: claude-reflect (#3971) Category: Memory & Context Persistence Author: Bayram Annakov From issue: #438 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/776ceed9f322e7f4889742d5fe47b454307f69a2",
+      "source": "GitHub - Awesome Claude Code",
+      "category": "Plugin",
+      "weight": 6,
+      "published": "2026-12-11T23:34:32+00:00"
+    },
+    {
+      "id": "92b59d74470b",
+      "title": "Tftjs: Claude apps, the Wrap app, the Limits of Vibe coding, Trinity football is over, and the usual Social Media Posts",
+      "summary": "I asked the librarian if they had books on paranoia, and she said, &#8220;They&#8217;re right behind you!&#8221; (rimshot)",
+      "url": "https://kenkousen.substack.com/p/tftjs-claude-apps-the-wrap-app-the",
+      "source": "Ken Kousen - Tales from the jar side",
+      "category": "Hack",
+      "weight": 6,
+      "published": "2026-11-29T23:25:15+00:00"
+    }
+  ]
+}
