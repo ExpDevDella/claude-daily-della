@@ -1,7 +1,7 @@
 {
-  "issue": 206,
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T00:10:49.322472-03:00",
+  "issue": 207,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:26:27.020684-03:00",
   "items": [
     {
       "id": "f769d315430a",
@@ -35,64 +35,64 @@
       "published": "2026-11-19T15:02:49+00:00"
     },
     {
-      "id": "bf4a6b341ac2",
-      "title": "6 projects anyone can make with Claude Code",
-      "summary": "The free recipes with download links & the exact prompts (without any coding)",
-      "url": "https://ruben.substack.com/p/6-projects-anyone-can-make-with-claude",
-      "source": "Ruben Hassid - How to AI",
-      "category": "Dica",
-      "weight": 8,
-      "published": "2026-12-09T09:06:21+00:00"
-    },
-    {
-      "id": "677bdcd9559f",
-      "title": "Make a Vox-style map video with Claude.",
-      "summary": "Copy paste the exact prompt in Opus 5.5",
-      "url": "https://ruben.substack.com/p/make-a-vox-style-map-video-with-claude",
-      "source": "Ruben Hassid - How to AI",
+      "id": "d81ee86d276a",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397",
+      "source": "GitHub - Anthropic MCP Servers",
       "category": "Novidade",
       "weight": 8,
-      "published": "2026-11-25T09:13:25+00:00"
+      "published": "2026-12-11T06:35:21+00:00"
     },
     {
-      "id": "6f13afca4c58",
-      "title": "4 prompts to erase your data from people-search sites",
-      "summary": "Paste into Claude or ChatGPT, in order, in the same chat.",
-      "url": "https://ruben.substack.com/p/4-prompts-to-erase-your-data-from",
-      "source": "Ruben Hassid - How to AI",
-      "category": "Dica",
-      "weight": 8,
-      "published": "2026-11-15T04:23:37+00:00"
-    },
-    {
-      "id": "92b59d74470b",
-      "title": "Tftjs: Claude apps, the Wrap app, the Limits of Vibe coding, Trinity football is over, and the usual Social Media Posts",
-      "summary": "I asked the librarian if they had books on paranoia, and she said, &#8220;They&#8217;re right behind you!&#8221; (rimshot)",
-      "url": "https://kenkousen.substack.com/p/tftjs-claude-apps-the-wrap-app-the",
-      "source": "Ken Kousen - Tales from the jar side",
-      "category": "Hack",
-      "weight": 6,
-      "published": "2026-11-29T23:25:15+00:00"
-    },
-    {
-      "id": "04882ff671aa",
-      "title": "Tales from the jar side: Claude Duet, JetBrains Air, a real Python, and the usual Social Media Posts",
-      "summary": "English is weird: read and lead rhyme, and read and lead rhyme, but read and lead don't rhyme, and neither do read and lead. (rimshot)",
-      "url": "https://kenkousen.substack.com/p/tales-from-the-jar-side-claude-duet",
-      "source": "Ken Kousen - Tales from the jar side",
-      "category": "Hack",
-      "weight": 6,
-      "published": "2026-10-26T01:21:02+00:00"
-    },
-    {
-      "id": "937b1217cedc",
-      "title": "Tales from the jar side: New video about Claude Code with any model, Some stats about my job, and the usual Social Media gags",
-      "summary": "Most puns make me numb, but math puns make me number. (rimshot)",
-      "url": "https://kenkousen.substack.com/p/tales-from-the-jar-side-new-video",
-      "source": "Ken Kousen - Tales from the jar side",
+      "id": "a5587d99b0e7",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5",
+      "source": "GitHub - Anthropic MCP Servers",
       "category": "Novidade",
-      "weight": 6,
-      "published": "2026-09-27T22:21:55+00:00"
+      "weight": 8,
+      "published": "2026-12-11T05:44:18+00:00"
+    },
+    {
+      "id": "6b7fc7d2231d",
+      "title": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1",
+      "summary": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:40:57+00:00"
+    },
+    {
+      "id": "3a2366f5c3fe",
+      "title": "Claude Fable 5.2 API Migration from Fable 5.1",
+      "summary": "Switch the Claude API model ID to claude-fable-5-2 and test preserved thinking, token budgets, tool compatibility, and rate limits before you roll it out.",
+      "url": "https://claudeai.dev/blog/claude-fable-52-api-migration/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9714e8d0b40a",
+      "title": "MiniMax M4 Review: Pricing, Coding Benchmarks, and How It Compares with Claude",
+      "summary": "MiniMax M4 brings a 1M-token context and low API prices to coding agents. We examine its benchmarks, open-weight status, community feedback, and practical trade-offs against Claude.",
+      "url": "https://claudeai.dev/blog/minimax-m4-coding-agents/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9fe26e7c528e",
+      "title": "Claude Opus 5.5 Use Cases: 3D Games, Interactive Books, and GPT-6.1 Sol",
+      "summary": "Explore real Claude Opus 5.5 community projects, from procedural 3D games to animated books, and compare its creative workflow with GPT-6.1 Sol.",
+      "url": "https://claudeai.dev/blog/claude-opus-55-use-cases-gpt-61-sol/",
+      "source": "claudeai.dev Blog",
+      "category": "Hack",
+      "weight": 8,
+      "published": "2026-10-07T00:00:00+00:00"
     },
     {
       "id": "6d034fb1e01e",
