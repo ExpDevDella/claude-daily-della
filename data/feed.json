@@ -1,8 +1,19 @@
 {
-  "issue": 208,
+  "issue": 209,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T02:32:18.088032-03:00",
+  "generated_at": "2026-12-16T17:47:29.866217-03:00",
   "items": [
+    {
+      "id": "c0570fb561b4",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts.…",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-16T15:38:16+00:00",
+      "featured": true
+    },
     {
       "id": "f769d315430a",
       "title": "What could AI help us discover?",
@@ -11,8 +22,7 @@
       "source": "YouTube - Anthropic",
       "category": "Video",
       "weight": 9,
-      "published": "2026-12-11T14:44:44+00:00",
-      "featured": true
+      "published": "2026-12-11T14:44:44+00:00"
     },
     {
       "id": "370056f87e28",
@@ -23,16 +33,6 @@
       "category": "Video",
       "weight": 9,
       "published": "2026-12-11T14:41:51+00:00"
-    },
-    {
-      "id": "f9730375d00b",
-      "title": "What we make of this moment, will make this moment.",
-      "summary": "What we* make of this moment, will make this moment. *a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and…",
-      "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
-      "source": "YouTube - Anthropic",
-      "category": "Video",
-      "weight": 9,
-      "published": "2026-11-19T15:02:49+00:00"
     },
     {
       "id": "d81ee86d276a",
@@ -95,6 +95,16 @@
       "published": "2026-10-07T00:00:00+00:00"
     },
     {
+      "id": "72068a64daef",
+      "title": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
+      "summary": "He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.",
+      "url": "https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules",
+      "source": "The AI Corner",
+      "category": "Hack",
+      "weight": 7,
+      "published": "2026-12-16T17:37:29+00:00"
+    },
+    {
       "id": "2f2087157593",
       "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
       "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
@@ -105,24 +115,14 @@
       "published": "2026-12-11T22:50:53+00:00"
     },
     {
-      "id": "b48349b08823",
-      "title": "AI Labs Just Shortened the Quantum Clock. Here Is the 8-Step Post-Quantum Playbook to Run Before Chrome’s March 15 Cutoff",
-      "summary": "Chrome plans to stop trusting P-256 certificate authorities on March 15, 2027. Get the 8-step post-quantum migration playbook, commands, 10 Claude prompts and a 90-day plan.",
-      "url": "https://www.the-ai-corner.com/p/post-quantum-migration-playbook-2027",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-12-08T18:06:29+00:00"
-    },
-    {
-      "id": "db1bba90bfc4",
-      "title": "AI-Powered Hackers Reached Admin in Under 3 Hours. The Median Critical Patch Took 43 Days. Here Is the Playbook to Close the Gap",
-      "summary": "Deepfake CEOs and AI-found bugs hit companies in 2026. Get the free 10-minute checklist, plus the 30-day playbook with tool prices and 12 Claude prompts.",
-      "url": "https://www.the-ai-corner.com/p/ai-cybersecurity-playbook-startups",
-      "source": "The AI Corner",
-      "category": "Hack",
-      "weight": 7,
-      "published": "2026-12-05T09:51:27+00:00"
+      "id": "ea8d24e49704",
+      "title": "docs: 2026-11 更新——补录最新模型与官方提示指南",
+      "summary": "docs: 2026-11 更新——补录最新模型与官方提示指南 依据各家官方文档与公告（核对日期 2026-11-14）补充 9–11 月发布的模型、接口变化与对写提示词的影响，保留原有内容。 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/c9cac9ec7bd71bfa1d1ea3f9e94bd5dc1e348682",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-11-14T04:23:22+00:00"
     }
   ]
 }
