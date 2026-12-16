@@ -1,0 +1,128 @@
+{
+  "issue": 207,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:26:27.020684-03:00",
+  "items": [
+    {
+      "id": "f769d315430a",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to…",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-11T14:44:44+00:00",
+      "featured": true
+    },
+    {
+      "id": "370056f87e28",
+      "title": "Inside Anthropic: Our new podcast",
+      "summary": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll…",
+      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-11T14:41:51+00:00"
+    },
+    {
+      "id": "f9730375d00b",
+      "title": "What we make of this moment, will make this moment.",
+      "summary": "What we* make of this moment, will make this moment. *a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and…",
+      "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-11-19T15:02:49+00:00"
+    },
+    {
+      "id": "d81ee86d276a",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T06:35:21+00:00"
+    },
+    {
+      "id": "a5587d99b0e7",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:44:18+00:00"
+    },
+    {
+      "id": "6b7fc7d2231d",
+      "title": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1",
+      "summary": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:40:57+00:00"
+    },
+    {
+      "id": "3a2366f5c3fe",
+      "title": "Claude Fable 5.2 API Migration from Fable 5.1",
+      "summary": "Switch the Claude API model ID to claude-fable-5-2 and test preserved thinking, token budgets, tool compatibility, and rate limits before you roll it out.",
+      "url": "https://claudeai.dev/blog/claude-fable-52-api-migration/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9714e8d0b40a",
+      "title": "MiniMax M4 Review: Pricing, Coding Benchmarks, and How It Compares with Claude",
+      "summary": "MiniMax M4 brings a 1M-token context and low API prices to coding agents. We examine its benchmarks, open-weight status, community feedback, and practical trade-offs against Claude.",
+      "url": "https://claudeai.dev/blog/minimax-m4-coding-agents/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9fe26e7c528e",
+      "title": "Claude Opus 5.5 Use Cases: 3D Games, Interactive Books, and GPT-6.1 Sol",
+      "summary": "Explore real Claude Opus 5.5 community projects, from procedural 3D games to animated books, and compare its creative workflow with GPT-6.1 Sol.",
+      "url": "https://claudeai.dev/blog/claude-opus-55-use-cases-gpt-61-sol/",
+      "source": "claudeai.dev Blog",
+      "category": "Hack",
+      "weight": 8,
+      "published": "2026-10-07T00:00:00+00:00"
+    },
+    {
+      "id": "6d034fb1e01e",
+      "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD",
+      "summary": "Article URL: https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/ Comments URL: https://news.ycombinator.com/item?id=50816010 Points: 22 # Comments: 1",
+      "url": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
+      "source": "Hacker News - Claude",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-12-08T23:05:24+00:00"
+    },
+    {
+      "id": "c072d34be0d3",
+      "title": "Moonshot Routed User Requests Through Claude, Anthropic Says",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says Comments URL: https://news.ycombinator.com/item?id=49647951 Points: 4 # Comments: 1",
+      "url": "https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says",
+      "source": "Hacker News - Claude",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-09-10T18:07:08+00:00"
+    },
+    {
+      "id": "f7d9dd9a8831",
+      "title": "I made a free MCP server so your Claude can read Claude/Anthropic news and RAG",
+      "summary": "Article URL: https://claudenews.online Comments URL: https://news.ycombinator.com/item?id=48630389 Points: 3 # Comments: 0",
+      "url": "https://claudenews.online",
+      "source": "Hacker News - Claude",
+      "category": "MCP",
+      "weight": 5,
+      "published": "2026-06-22T14:11:53+00:00"
+    }
+  ]
+}
