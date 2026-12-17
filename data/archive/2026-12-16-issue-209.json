@@ -1,0 +1,128 @@
+{
+  "issue": 209,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T17:47:29.866217-03:00",
+  "items": [
+    {
+      "id": "c0570fb561b4",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts.…",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-16T15:38:16+00:00",
+      "featured": true
+    },
+    {
+      "id": "f769d315430a",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to…",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-11T14:44:44+00:00"
+    },
+    {
+      "id": "370056f87e28",
+      "title": "Inside Anthropic: Our new podcast",
+      "summary": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll…",
+      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-11T14:41:51+00:00"
+    },
+    {
+      "id": "d81ee86d276a",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T06:35:21+00:00"
+    },
+    {
+      "id": "a5587d99b0e7",
+      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2",
+      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:44:18+00:00"
+    },
+    {
+      "id": "6b7fc7d2231d",
+      "title": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1",
+      "summary": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-11T05:40:57+00:00"
+    },
+    {
+      "id": "3a2366f5c3fe",
+      "title": "Claude Fable 5.2 API Migration from Fable 5.1",
+      "summary": "Switch the Claude API model ID to claude-fable-5-2 and test preserved thinking, token budgets, tool compatibility, and rate limits before you roll it out.",
+      "url": "https://claudeai.dev/blog/claude-fable-52-api-migration/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9714e8d0b40a",
+      "title": "MiniMax M4 Review: Pricing, Coding Benchmarks, and How It Compares with Claude",
+      "summary": "MiniMax M4 brings a 1M-token context and low API prices to coding agents. We examine its benchmarks, open-weight status, community feedback, and practical trade-offs against Claude.",
+      "url": "https://claudeai.dev/blog/minimax-m4-coding-agents/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9fe26e7c528e",
+      "title": "Claude Opus 5.5 Use Cases: 3D Games, Interactive Books, and GPT-6.1 Sol",
+      "summary": "Explore real Claude Opus 5.5 community projects, from procedural 3D games to animated books, and compare its creative workflow with GPT-6.1 Sol.",
+      "url": "https://claudeai.dev/blog/claude-opus-55-use-cases-gpt-61-sol/",
+      "source": "claudeai.dev Blog",
+      "category": "Hack",
+      "weight": 8,
+      "published": "2026-10-07T00:00:00+00:00"
+    },
+    {
+      "id": "72068a64daef",
+      "title": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
+      "summary": "He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.",
+      "url": "https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules",
+      "source": "The AI Corner",
+      "category": "Hack",
+      "weight": 7,
+      "published": "2026-12-16T17:37:29+00:00"
+    },
+    {
+      "id": "2f2087157593",
+      "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
+      "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
+      "url": "https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-11T22:50:53+00:00"
+    },
+    {
+      "id": "ea8d24e49704",
+      "title": "docs: 2026-11 更新——补录最新模型与官方提示指南",
+      "summary": "docs: 2026-11 更新——补录最新模型与官方提示指南 依据各家官方文档与公告（核对日期 2026-11-14）补充 9–11 月发布的模型、接口变化与对写提示词的影响，保留原有内容。 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/c9cac9ec7bd71bfa1d1ea3f9e94bd5dc1e348682",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-11-14T04:23:22+00:00"
+    }
+  ]
+}

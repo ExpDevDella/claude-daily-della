@@ -1,8 +1,29 @@
 {
-  "issue": 209,
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:47:29.866217-03:00",
+  "issue": 210,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:37:22.817548-03:00",
   "items": [
+    {
+      "id": "744102fd44d5",
+      "title": "The latest from our biology team",
+      "summary": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com.…",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:24:23+00:00",
+      "featured": true
+    },
+    {
+      "id": "5c896f4badc7",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for…",
+      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:12:59+00:00"
+    },
     {
       "id": "c0570fb561b4",
       "title": "What could AI help us discover?",
@@ -11,28 +32,7 @@
       "source": "YouTube - Anthropic",
       "category": "Video",
       "weight": 9,
-      "published": "2026-12-16T15:38:16+00:00",
-      "featured": true
-    },
-    {
-      "id": "f769d315430a",
-      "title": "What could AI help us discover?",
-      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to…",
-      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
-      "source": "YouTube - Anthropic",
-      "category": "Video",
-      "weight": 9,
-      "published": "2026-12-11T14:44:44+00:00"
-    },
-    {
-      "id": "370056f87e28",
-      "title": "Inside Anthropic: Our new podcast",
-      "summary": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll…",
-      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
-      "source": "YouTube - Anthropic",
-      "category": "Video",
-      "weight": 9,
-      "published": "2026-12-11T14:41:51+00:00"
+      "published": "2026-12-16T15:38:16+00:00"
     },
     {
       "id": "d81ee86d276a",
