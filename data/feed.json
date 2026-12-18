@@ -1,7 +1,7 @@
 {
-  "issue": 210,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:37:22.817548-03:00",
+  "issue": 211,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:21:36.273009-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -35,34 +35,44 @@
       "published": "2026-12-16T15:38:16+00:00"
     },
     {
-      "id": "d81ee86d276a",
-      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up",
-      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397",
+      "id": "feed2603fdd3",
+      "title": "fix(filesystem): GHSA-rppc-7pwm-qf4p review fixes",
+      "summary": "fix(filesystem): GHSA-rppc-7pwm-qf4p review fixes Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/843c47c663d6423006523aa151ffef6767921a17",
       "source": "GitHub - Anthropic MCP Servers",
       "category": "Novidade",
       "weight": 8,
-      "published": "2026-12-11T06:35:21+00:00"
+      "published": "2026-12-18T04:15:15+00:00"
     },
     {
-      "id": "a5587d99b0e7",
-      "title": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2",
-      "summary": "docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5",
+      "id": "694ffda07944",
+      "title": "fix(git): GHSA-3vc8-qc33-7g2j review fixes",
+      "summary": "fix(git): GHSA-3vc8-qc33-7g2j review fixes Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/618b33e6838efd672c223429ac7c7d1318738b83",
       "source": "GitHub - Anthropic MCP Servers",
       "category": "Novidade",
       "weight": 8,
-      "published": "2026-12-11T05:44:18+00:00"
+      "published": "2026-12-18T03:58:46+00:00"
     },
     {
-      "id": "6b7fc7d2231d",
-      "title": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1",
-      "summary": "test(fetch): GHSA-hv7x-73r7-c6pf review round 1 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618",
+      "id": "b307cf321a3f",
+      "title": "fix(filesystem): GHSA-rppc-7pwm-qf4p",
+      "summary": "fix(filesystem): GHSA-rppc-7pwm-qf4p Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/c5e88c1a18da94858816dde04afbc394002dd953",
       "source": "GitHub - Anthropic MCP Servers",
       "category": "Novidade",
       "weight": 8,
-      "published": "2026-12-11T05:40:57+00:00"
+      "published": "2026-12-18T03:55:58+00:00"
+    },
+    {
+      "id": "63b0685a9099",
+      "title": "Claude Conjectures Explained: Hundreds of Biology Hypotheses and Up to $100M in Grants",
+      "summary": "Read one Claude Conjectures entry through the eyes of a developer, see what the evidence supports, and check who can apply for Anthropic’s research grants.",
+      "url": "https://claudeai.dev/blog/claude-conjectures/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-18T00:00:00+00:00"
     },
     {
       "id": "3a2366f5c3fe",
@@ -85,44 +95,34 @@
       "published": "2026-12-04T00:00:00+00:00"
     },
     {
-      "id": "9fe26e7c528e",
-      "title": "Claude Opus 5.5 Use Cases: 3D Games, Interactive Books, and GPT-6.1 Sol",
-      "summary": "Explore real Claude Opus 5.5 community projects, from procedural 3D games to animated books, and compare its creative workflow with GPT-6.1 Sol.",
-      "url": "https://claudeai.dev/blog/claude-opus-55-use-cases-gpt-61-sol/",
-      "source": "claudeai.dev Blog",
-      "category": "Hack",
-      "weight": 8,
-      "published": "2026-10-07T00:00:00+00:00"
-    },
-    {
-      "id": "72068a64daef",
-      "title": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
-      "summary": "He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.",
-      "url": "https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules",
+      "id": "1c71d4809b8d",
+      "title": "Record It Once, Never Do It Again: GPT-6.3 Astra Turns Screen Recordings Into Tools",
+      "summary": "A minute of video now costs about 40 cents to read. The 4-step loop, what Ramp and Datadog measured, and when Claude or Gemini is the better pick.",
+      "url": "https://www.the-ai-corner.com/p/gpt-6-3-astra-screen-recording-automation-playbook",
       "source": "The AI Corner",
       "category": "Hack",
       "weight": 7,
-      "published": "2026-12-16T17:37:29+00:00"
+      "published": "2026-12-18T14:52:30+00:00"
     },
     {
-      "id": "2f2087157593",
-      "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
-      "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
-      "url": "https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-12-11T22:50:53+00:00"
-    },
-    {
-      "id": "ea8d24e49704",
-      "title": "docs: 2026-11 更新——补录最新模型与官方提示指南",
-      "summary": "docs: 2026-11 更新——补录最新模型与官方提示指南 依据各家官方文档与公告（核对日期 2026-11-14）补充 9–11 月发布的模型、接口变化与对写提示词的影响，保留原有内容。 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/c9cac9ec7bd71bfa1d1ea3f9e94bd5dc1e348682",
+      "id": "dfb4bf4caa9e",
+      "title": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91)",
+      "summary": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91) Merged manually: resolved conflict with main. Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2da45d4d3d86f9dbff8b034f4545f4288a24f9b1",
       "source": "GitHub - Awesome Claude Prompts",
       "category": "Novidade",
       "weight": 5,
-      "published": "2026-11-14T04:23:22+00:00"
+      "published": "2026-12-11T04:07:22+00:00"
+    },
+    {
+      "id": "1a4dd32720b0",
+      "title": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "summary": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2de1cc0ef551a495c0680bb1c6de15513068f953",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Dica",
+      "weight": 5,
+      "published": "2026-12-11T04:01:08+00:00"
     }
   ]
 }
