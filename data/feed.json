@@ -1,7 +1,7 @@
 {
-  "issue": 212,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T13:29:14.420308-03:00",
+  "issue": 213,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:47:17.256748-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -105,24 +105,24 @@
       "published": "2026-12-18T14:52:30+00:00"
     },
     {
-      "id": "dfb4bf4caa9e",
-      "title": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91)",
-      "summary": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91) Merged manually: resolved conflict with main. Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2da45d4d3d86f9dbff8b034f4545f4288a24f9b1",
-      "source": "GitHub - Awesome Claude Prompts",
-      "category": "Novidade",
-      "weight": 5,
-      "published": "2026-12-11T04:07:22+00:00"
+      "id": "72068a64daef",
+      "title": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
+      "summary": "He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.",
+      "url": "https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules",
+      "source": "The AI Corner",
+      "category": "Hack",
+      "weight": 7,
+      "published": "2026-12-16T17:37:29+00:00"
     },
     {
-      "id": "1a4dd32720b0",
-      "title": "Add Summarize Long Email Threads prompts (10) (#75)",
-      "summary": "Add Summarize Long Email Threads prompts (10) (#75)",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2de1cc0ef551a495c0680bb1c6de15513068f953",
-      "source": "GitHub - Awesome Claude Prompts",
+      "id": "2f2087157593",
+      "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
+      "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
+      "url": "https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026",
+      "source": "The AI Corner",
       "category": "Dica",
-      "weight": 5,
-      "published": "2026-12-11T04:01:08+00:00"
+      "weight": 7,
+      "published": "2026-12-11T22:50:53+00:00"
     }
   ]
 }
