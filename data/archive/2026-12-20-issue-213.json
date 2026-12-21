@@ -1,0 +1,128 @@
+{
+  "issue": 213,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:47:17.256748-03:00",
+  "items": [
+    {
+      "id": "744102fd44d5",
+      "title": "The latest from our biology team",
+      "summary": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com.…",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:24:23+00:00",
+      "featured": true
+    },
+    {
+      "id": "5c896f4badc7",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for…",
+      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:12:59+00:00"
+    },
+    {
+      "id": "c0570fb561b4",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts.…",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-16T15:38:16+00:00"
+    },
+    {
+      "id": "feed2603fdd3",
+      "title": "fix(filesystem): GHSA-rppc-7pwm-qf4p review fixes",
+      "summary": "fix(filesystem): GHSA-rppc-7pwm-qf4p review fixes Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/843c47c663d6423006523aa151ffef6767921a17",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-18T04:15:15+00:00"
+    },
+    {
+      "id": "694ffda07944",
+      "title": "fix(git): GHSA-3vc8-qc33-7g2j review fixes",
+      "summary": "fix(git): GHSA-3vc8-qc33-7g2j review fixes Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/618b33e6838efd672c223429ac7c7d1318738b83",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-18T03:58:46+00:00"
+    },
+    {
+      "id": "b307cf321a3f",
+      "title": "fix(filesystem): GHSA-rppc-7pwm-qf4p",
+      "summary": "fix(filesystem): GHSA-rppc-7pwm-qf4p Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/c5e88c1a18da94858816dde04afbc394002dd953",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-18T03:55:58+00:00"
+    },
+    {
+      "id": "63b0685a9099",
+      "title": "Claude Conjectures Explained: Hundreds of Biology Hypotheses and Up to $100M in Grants",
+      "summary": "Read one Claude Conjectures entry through the eyes of a developer, see what the evidence supports, and check who can apply for Anthropic’s research grants.",
+      "url": "https://claudeai.dev/blog/claude-conjectures/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "3a2366f5c3fe",
+      "title": "Claude Fable 5.2 API Migration from Fable 5.1",
+      "summary": "Switch the Claude API model ID to claude-fable-5-2 and test preserved thinking, token budgets, tool compatibility, and rate limits before you roll it out.",
+      "url": "https://claudeai.dev/blog/claude-fable-52-api-migration/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "9714e8d0b40a",
+      "title": "MiniMax M4 Review: Pricing, Coding Benchmarks, and How It Compares with Claude",
+      "summary": "MiniMax M4 brings a 1M-token context and low API prices to coding agents. We examine its benchmarks, open-weight status, community feedback, and practical trade-offs against Claude.",
+      "url": "https://claudeai.dev/blog/minimax-m4-coding-agents/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "1c71d4809b8d",
+      "title": "Record It Once, Never Do It Again: GPT-6.3 Astra Turns Screen Recordings Into Tools",
+      "summary": "A minute of video now costs about 40 cents to read. The 4-step loop, what Ramp and Datadog measured, and when Claude or Gemini is the better pick.",
+      "url": "https://www.the-ai-corner.com/p/gpt-6-3-astra-screen-recording-automation-playbook",
+      "source": "The AI Corner",
+      "category": "Hack",
+      "weight": 7,
+      "published": "2026-12-18T14:52:30+00:00"
+    },
+    {
+      "id": "72068a64daef",
+      "title": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
+      "summary": "He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.",
+      "url": "https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules",
+      "source": "The AI Corner",
+      "category": "Hack",
+      "weight": 7,
+      "published": "2026-12-16T17:37:29+00:00"
+    },
+    {
+      "id": "2f2087157593",
+      "title": "Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO",
+      "summary": "QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.",
+      "url": "https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-11T22:50:53+00:00"
+    }
+  ]
+}
