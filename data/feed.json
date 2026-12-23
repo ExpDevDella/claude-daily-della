@@ -1,7 +1,7 @@
 {
-  "issue": 215,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T15:43:23.513989-03:00",
+  "issue": 216,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:38:01.110215-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -33,6 +33,26 @@
       "category": "Video",
       "weight": 9,
       "published": "2026-12-16T15:38:16+00:00"
+    },
+    {
+      "id": "2c41957f7e83",
+      "title": "Claude this week — Opus 5.6, Sonnet 5.6 and 3D Builds",
+      "summary": "Claude releases for December 16–22, 2026. Compare 5.6 API costs, design a cable guide with 3D Builds and check new voice, project and developer features.",
+      "url": "https://claudeai.dev/blog/claude-opus-sonnet-56-3d-builds/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "758a2d6f62b3",
+      "title": "Prompting Opus 5.6 — 25 Examples From Real Claude Workflows",
+      "summary": "Prompting Opus 5.6 with 25 copyable Claude prompts for coding, UI design, research, writing and 3D. See what went wrong and how to check each result.",
+      "url": "https://claudeai.dev/blog/prompting-opus-5-6/",
+      "source": "claudeai.dev Blog",
+      "category": "Hack",
+      "weight": 8,
+      "published": "2026-12-23T00:00:00+00:00"
     },
     {
       "id": "62576646efa6",
@@ -75,24 +95,14 @@
       "published": "2026-12-18T03:55:58+00:00"
     },
     {
-      "id": "63b0685a9099",
-      "title": "Claude Conjectures Explained: Hundreds of Biology Hypotheses and Up to $100M in Grants",
-      "summary": "Read one Claude Conjectures entry through the eyes of a developer, see what the evidence supports, and check who can apply for Anthropic’s research grants.",
-      "url": "https://claudeai.dev/blog/claude-conjectures/",
-      "source": "claudeai.dev Blog",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "3a2366f5c3fe",
-      "title": "Claude Fable 5.2 API Migration from Fable 5.1",
-      "summary": "Switch the Claude API model ID to claude-fable-5-2 and test preserved thinking, token budgets, tool compatibility, and rate limits before you roll it out.",
-      "url": "https://claudeai.dev/blog/claude-fable-52-api-migration/",
-      "source": "claudeai.dev Blog",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-04T00:00:00+00:00"
+      "id": "5f2d23e1e6bb",
+      "title": "Anthropic Runs 43,000 AI Agents Internally. One Team Asked Permission 61,435 Times in a Day.",
+      "summary": "Anthropic's 8 month data and UC Berkeley's 5x Harness Tax study show why 1 stronger model beats 4 agents and where extra spend actually pays off.",
+      "url": "https://www.the-ai-corner.com/p/anthropic-43000-ai-agents-harness-tax-playbook",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-23T17:37:28+00:00"
     },
     {
       "id": "1c71d4809b8d",
@@ -103,16 +113,6 @@
       "category": "Hack",
       "weight": 7,
       "published": "2026-12-18T14:52:30+00:00"
-    },
-    {
-      "id": "72068a64daef",
-      "title": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
-      "summary": "He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.",
-      "url": "https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules",
-      "source": "The AI Corner",
-      "category": "Hack",
-      "weight": 7,
-      "published": "2026-12-16T17:37:29+00:00"
     },
     {
       "id": "0fcc041f8ae7",
