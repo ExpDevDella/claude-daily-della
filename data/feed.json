@@ -1,7 +1,7 @@
 {
-  "issue": 217,
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T15:16:19.194578-03:00",
+  "issue": 218,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:18:20.568556-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -95,14 +95,14 @@
       "published": "2026-12-18T03:55:58+00:00"
     },
     {
-      "id": "5f2d23e1e6bb",
-      "title": "Anthropic Runs 43,000 AI Agents Internally. One Team Asked Permission 61,435 Times in a Day.",
-      "summary": "Anthropic's 8 month data and UC Berkeley's 5x Harness Tax study show why 1 stronger model beats 4 agents and where extra spend actually pays off.",
-      "url": "https://www.the-ai-corner.com/p/anthropic-43000-ai-agents-harness-tax-playbook",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-12-23T17:37:28+00:00"
+      "id": "b68421923407",
+      "title": "Add resource: Learn Everything (#4193)",
+      "summary": "Add resource: Learn Everything (#4193) Category: Documentation, Knowledge & Learning Author: DiegoRecover8 From issue: #3759 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/c1818461e68c922406f2d4eec3c6a2743971e502",
+      "source": "GitHub - Awesome Claude Code",
+      "category": "Plugin",
+      "weight": 6,
+      "published": "2026-12-24T19:43:50+00:00"
     },
     {
       "id": "ec3bcca02ee1",
