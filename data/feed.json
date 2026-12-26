@@ -1,7 +1,7 @@
 {
-  "issue": 218,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T15:18:20.568556-03:00",
+  "issue": 219,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:16:44.172344-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -35,6 +35,36 @@
       "published": "2026-12-16T15:38:16+00:00"
     },
     {
+      "id": "fa96761a5dd1",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr review round 2",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/f1278b679c7ed6784542c8da2f566423b7e7c4f2",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T22:31:49+00:00"
+    },
+    {
+      "id": "fce4c5d455b3",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr review findings",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr review findings Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/b936de8df09a1a88162399dc2faf5c7e68cf82d1",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T22:22:08+00:00"
+    },
+    {
+      "id": "f4ec51d12c71",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr Co-Authored-By: Claude Opus 5.6 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/f026f78705eb5c4e5cac725d157a55148d51cd9c",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T21:58:22+00:00"
+    },
+    {
       "id": "2c41957f7e83",
       "title": "Claude this week — Opus 5.6, Sonnet 5.6 and 3D Builds",
       "summary": "Claude releases for December 16–22, 2026. Compare 5.6 API costs, design a cable guide with 3D Builds and check new voice, project and developer features.",
@@ -55,44 +85,14 @@
       "published": "2026-12-23T00:00:00+00:00"
     },
     {
-      "id": "62576646efa6",
-      "title": "How to Claim Claude Code Holiday Stickers with /letter",
-      "summary": "Try /letter in Claude Code to find the free 2026 holiday sticker pack. Check eligible plans, shipping, and why /stickers can say “All claimed for now.”",
-      "url": "https://claudeai.dev/blog/claude-code-holiday-stickers/",
-      "source": "claudeai.dev Blog",
-      "category": "Dica",
-      "weight": 8,
-      "published": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "id": "feed2603fdd3",
-      "title": "fix(filesystem): GHSA-rppc-7pwm-qf4p review fixes",
-      "summary": "fix(filesystem): GHSA-rppc-7pwm-qf4p review fixes Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/843c47c663d6423006523aa151ffef6767921a17",
-      "source": "GitHub - Anthropic MCP Servers",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-18T04:15:15+00:00"
-    },
-    {
-      "id": "694ffda07944",
-      "title": "fix(git): GHSA-3vc8-qc33-7g2j review fixes",
-      "summary": "fix(git): GHSA-3vc8-qc33-7g2j review fixes Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/618b33e6838efd672c223429ac7c7d1318738b83",
-      "source": "GitHub - Anthropic MCP Servers",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-18T03:58:46+00:00"
-    },
-    {
-      "id": "b307cf321a3f",
-      "title": "fix(filesystem): GHSA-rppc-7pwm-qf4p",
-      "summary": "fix(filesystem): GHSA-rppc-7pwm-qf4p Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
-      "url": "https://github.com/modelcontextprotocol/servers/commit/c5e88c1a18da94858816dde04afbc394002dd953",
-      "source": "GitHub - Anthropic MCP Servers",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-18T03:55:58+00:00"
+      "id": "43ee9a22f736",
+      "title": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
+      "summary": "Cut outbound spend 95% vs an $8,300/mo US SDR. Inside the 5-layer Claude, Clay, and MCP stack hitting 10.7%+ replies, with config, 6 prompts, and P&L.",
+      "url": "https://www.the-ai-corner.com/p/ai-gtm-engineer-playbook-claude-clay-mcp-outbound-2027",
+      "source": "The AI Corner",
+      "category": "MCP",
+      "weight": 7,
+      "published": "2026-12-26T14:50:30+00:00"
     },
     {
       "id": "b68421923407",
@@ -105,24 +105,24 @@
       "published": "2026-12-24T19:43:50+00:00"
     },
     {
-      "id": "ec3bcca02ee1",
-      "title": "Add resource: Squinch (#4192)",
-      "summary": "Add resource: Squinch (#4192) Category: Documentation, Knowledge & Learning Author: jquatier From issue: #3876 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/9415b46cd8059d41bc7c9bde92a4d40f1c21d374",
-      "source": "GitHub - Awesome Claude Code",
-      "category": "Plugin",
-      "weight": 6,
-      "published": "2026-12-24T15:52:15+00:00"
-    },
-    {
-      "id": "ea8d24e49704",
-      "title": "docs: 2026-11 更新——补录最新模型与官方提示指南",
-      "summary": "docs: 2026-11 更新——补录最新模型与官方提示指南 依据各家官方文档与公告（核对日期 2026-11-14）补充 9–11 月发布的模型、接口变化与对写提示词的影响，保留原有内容。 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/c9cac9ec7bd71bfa1d1ea3f9e94bd5dc1e348682",
+      "id": "dfb4bf4caa9e",
+      "title": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91)",
+      "summary": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91) Merged manually: resolved conflict with main. Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2da45d4d3d86f9dbff8b034f4545f4288a24f9b1",
       "source": "GitHub - Awesome Claude Prompts",
       "category": "Novidade",
       "weight": 5,
-      "published": "2026-11-14T04:23:22+00:00"
+      "published": "2026-12-11T04:07:22+00:00"
+    },
+    {
+      "id": "1a4dd32720b0",
+      "title": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "summary": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2de1cc0ef551a495c0680bb1c6de15513068f953",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Dica",
+      "weight": 5,
+      "published": "2026-12-11T04:01:08+00:00"
     }
   ]
 }
