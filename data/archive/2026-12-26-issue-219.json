@@ -1,0 +1,128 @@
+{
+  "issue": 219,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:16:44.172344-03:00",
+  "items": [
+    {
+      "id": "744102fd44d5",
+      "title": "The latest from our biology team",
+      "summary": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com.…",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:24:23+00:00",
+      "featured": true
+    },
+    {
+      "id": "5c896f4badc7",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for…",
+      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:12:59+00:00"
+    },
+    {
+      "id": "c0570fb561b4",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts.…",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-16T15:38:16+00:00"
+    },
+    {
+      "id": "fa96761a5dd1",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr review round 2",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/f1278b679c7ed6784542c8da2f566423b7e7c4f2",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T22:31:49+00:00"
+    },
+    {
+      "id": "fce4c5d455b3",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr review findings",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr review findings Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/b936de8df09a1a88162399dc2faf5c7e68cf82d1",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T22:22:08+00:00"
+    },
+    {
+      "id": "f4ec51d12c71",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr Co-Authored-By: Claude Opus 5.6 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/f026f78705eb5c4e5cac725d157a55148d51cd9c",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T21:58:22+00:00"
+    },
+    {
+      "id": "2c41957f7e83",
+      "title": "Claude this week — Opus 5.6, Sonnet 5.6 and 3D Builds",
+      "summary": "Claude releases for December 16–22, 2026. Compare 5.6 API costs, design a cable guide with 3D Builds and check new voice, project and developer features.",
+      "url": "https://claudeai.dev/blog/claude-opus-sonnet-56-3d-builds/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "758a2d6f62b3",
+      "title": "Prompting Opus 5.6 — 25 Examples From Real Claude Workflows",
+      "summary": "Prompting Opus 5.6 with 25 copyable Claude prompts for coding, UI design, research, writing and 3D. See what went wrong and how to check each result.",
+      "url": "https://claudeai.dev/blog/prompting-opus-5-6/",
+      "source": "claudeai.dev Blog",
+      "category": "Hack",
+      "weight": 8,
+      "published": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "43ee9a22f736",
+      "title": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
+      "summary": "Cut outbound spend 95% vs an $8,300/mo US SDR. Inside the 5-layer Claude, Clay, and MCP stack hitting 10.7%+ replies, with config, 6 prompts, and P&L.",
+      "url": "https://www.the-ai-corner.com/p/ai-gtm-engineer-playbook-claude-clay-mcp-outbound-2027",
+      "source": "The AI Corner",
+      "category": "MCP",
+      "weight": 7,
+      "published": "2026-12-26T14:50:30+00:00"
+    },
+    {
+      "id": "b68421923407",
+      "title": "Add resource: Learn Everything (#4193)",
+      "summary": "Add resource: Learn Everything (#4193) Category: Documentation, Knowledge & Learning Author: DiegoRecover8 From issue: #3759 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/c1818461e68c922406f2d4eec3c6a2743971e502",
+      "source": "GitHub - Awesome Claude Code",
+      "category": "Plugin",
+      "weight": 6,
+      "published": "2026-12-24T19:43:50+00:00"
+    },
+    {
+      "id": "dfb4bf4caa9e",
+      "title": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91)",
+      "summary": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91) Merged manually: resolved conflict with main. Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2da45d4d3d86f9dbff8b034f4545f4288a24f9b1",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-12-11T04:07:22+00:00"
+    },
+    {
+      "id": "1a4dd32720b0",
+      "title": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "summary": "Add Summarize Long Email Threads prompts (10) (#75)",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2de1cc0ef551a495c0680bb1c6de15513068f953",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Dica",
+      "weight": 5,
+      "published": "2026-12-11T04:01:08+00:00"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "issue": 219,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T14:16:44.172344-03:00",
+  "issue": 220,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:46:04.631373-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -33,6 +33,16 @@
       "category": "Video",
       "weight": 9,
       "published": "2026-12-16T15:38:16+00:00"
+    },
+    {
+      "id": "8109a3594f22",
+      "title": "How to Use Claude 3D Builds — 10 Prompts and a Printable Fit Test",
+      "summary": "Open Claude 3D Builds, model a card stand, and check the fit with a downloadable STL. Includes 10 prompts, plan pricing, and when to export 3MF or STEP.",
+      "url": "https://claudeai.dev/blog/claude-3d-builds/",
+      "source": "claudeai.dev Blog",
+      "category": "Dica",
+      "weight": 8,
+      "published": "2026-12-27T00:00:00+00:00"
     },
     {
       "id": "fa96761a5dd1",
@@ -93,16 +103,6 @@
       "category": "MCP",
       "weight": 7,
       "published": "2026-12-26T14:50:30+00:00"
-    },
-    {
-      "id": "b68421923407",
-      "title": "Add resource: Learn Everything (#4193)",
-      "summary": "Add resource: Learn Everything (#4193) Category: Documentation, Knowledge & Learning Author: DiegoRecover8 From issue: #3759 Co-authored-by: github-actions[bot] &lt;github-actions[bot]@users.noreply.github.com&gt;",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code/commit/c1818461e68c922406f2d4eec3c6a2743971e502",
-      "source": "GitHub - Awesome Claude Code",
-      "category": "Plugin",
-      "weight": 6,
-      "published": "2026-12-24T19:43:50+00:00"
     },
     {
       "id": "dfb4bf4caa9e",
