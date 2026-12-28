@@ -1,7 +1,7 @@
 {
-  "issue": 220,
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T14:46:04.631373-03:00",
+  "issue": 221,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:57:09.704833-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -95,34 +95,34 @@
       "published": "2026-12-23T00:00:00+00:00"
     },
     {
-      "id": "43ee9a22f736",
-      "title": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
-      "summary": "Cut outbound spend 95% vs an $8,300/mo US SDR. Inside the 5-layer Claude, Clay, and MCP stack hitting 10.7%+ replies, with config, 6 prompts, and P&L.",
-      "url": "https://www.the-ai-corner.com/p/ai-gtm-engineer-playbook-claude-clay-mcp-outbound-2027",
-      "source": "The AI Corner",
-      "category": "MCP",
-      "weight": 7,
-      "published": "2026-12-26T14:50:30+00:00"
-    },
-    {
-      "id": "dfb4bf4caa9e",
-      "title": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91)",
-      "summary": "Add Check a Supplier Invoice Before Paying (five AP prompts) (#91) Merged manually: resolved conflict with main. Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2da45d4d3d86f9dbff8b034f4545f4288a24f9b1",
-      "source": "GitHub - Awesome Claude Prompts",
+      "id": "6d034fb1e01e",
+      "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD",
+      "summary": "Article URL: https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/ Comments URL: https://news.ycombinator.com/item?id=50816010 Points: 22 # Comments: 1",
+      "url": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
+      "source": "Hacker News - Claude",
       "category": "Novidade",
       "weight": 5,
-      "published": "2026-12-11T04:07:22+00:00"
+      "published": "2026-12-08T23:05:24+00:00"
     },
     {
-      "id": "1a4dd32720b0",
-      "title": "Add Summarize Long Email Threads prompts (10) (#75)",
-      "summary": "Add Summarize Long Email Threads prompts (10) (#75)",
-      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/2de1cc0ef551a495c0680bb1c6de15513068f953",
-      "source": "GitHub - Awesome Claude Prompts",
-      "category": "Dica",
+      "id": "c072d34be0d3",
+      "title": "Moonshot Routed User Requests Through Claude, Anthropic Says",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says Comments URL: https://news.ycombinator.com/item?id=49647951 Points: 4 # Comments: 1",
+      "url": "https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says",
+      "source": "Hacker News - Claude",
+      "category": "Novidade",
       "weight": 5,
-      "published": "2026-12-11T04:01:08+00:00"
+      "published": "2026-09-10T18:07:08+00:00"
+    },
+    {
+      "id": "f7d9dd9a8831",
+      "title": "I made a free MCP server so your Claude can read Claude/Anthropic news and RAG",
+      "summary": "Article URL: https://claudenews.online Comments URL: https://news.ycombinator.com/item?id=48630389 Points: 3 # Comments: 0",
+      "url": "https://claudenews.online",
+      "source": "Hacker News - Claude",
+      "category": "MCP",
+      "weight": 5,
+      "published": "2026-06-22T14:11:53+00:00"
     }
   ]
 }
