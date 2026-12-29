@@ -1,7 +1,7 @@
 {
-  "issue": 221,
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T18:57:09.704833-03:00",
+  "issue": 222,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:35:50.231119-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -33,6 +33,26 @@
       "category": "Video",
       "weight": 9,
       "published": "2026-12-16T15:38:16+00:00"
+    },
+    {
+      "id": "4b94d47f4327",
+      "title": "Claude Umber Finch — Was Your Account in Anthropic’s Test?",
+      "summary": "Found an Umber Finch file? Check which Claude accounts were in scope, what Anthropic collected and which desktop update removes the code on your release channel.",
+      "url": "https://claudeai.dev/blog/anthropic-umber-finch/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "id": "81b44826dbce",
+      "title": "Claude Code Bug Prevention Results — What 30–40% Means",
+      "summary": "Boris Cherny reported 30–40% on past bugs. See why 90% was the target, what happened in a 120-bug test, and which regressions your new CI checks actually catch.",
+      "url": "https://claudeai.dev/blog/claude-code-bug-prevention-results/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-29T00:00:00+00:00"
     },
     {
       "id": "8109a3594f22",
@@ -75,54 +95,34 @@
       "published": "2026-12-25T21:58:22+00:00"
     },
     {
-      "id": "2c41957f7e83",
-      "title": "Claude this week — Opus 5.6, Sonnet 5.6 and 3D Builds",
-      "summary": "Claude releases for December 16–22, 2026. Compare 5.6 API costs, design a cable guide with 3D Builds and check new voice, project and developer features.",
-      "url": "https://claudeai.dev/blog/claude-opus-sonnet-56-3d-builds/",
-      "source": "claudeai.dev Blog",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-23T00:00:00+00:00"
+      "id": "ea7f9b5e1e3a",
+      "title": "Claude Code's Creator Says 1 Engineer Does the Work of 10 to 100. Here Are the 10 Lessons Behind It.",
+      "summary": "A team that deletes its own prompts, lets Claude approve Claude's code, and answers to a creator who stopped reading that code about 6 months ago.",
+      "url": "https://www.the-ai-corner.com/p/claude-code-boris-cherny-lessons",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-29T17:04:38+00:00"
     },
     {
-      "id": "758a2d6f62b3",
-      "title": "Prompting Opus 5.6 — 25 Examples From Real Claude Workflows",
-      "summary": "Prompting Opus 5.6 with 25 copyable Claude prompts for coding, UI design, research, writing and 3D. See what went wrong and how to check each result.",
-      "url": "https://claudeai.dev/blog/prompting-opus-5-6/",
-      "source": "claudeai.dev Blog",
-      "category": "Hack",
-      "weight": 8,
-      "published": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "id": "6d034fb1e01e",
-      "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD",
-      "summary": "Article URL: https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/ Comments URL: https://news.ycombinator.com/item?id=50816010 Points: 22 # Comments: 1",
-      "url": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
-      "source": "Hacker News - Claude",
-      "category": "Novidade",
-      "weight": 5,
-      "published": "2026-12-08T23:05:24+00:00"
-    },
-    {
-      "id": "c072d34be0d3",
-      "title": "Moonshot Routed User Requests Through Claude, Anthropic Says",
-      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says Comments URL: https://news.ycombinator.com/item?id=49647951 Points: 4 # Comments: 1",
-      "url": "https://www.bloomberg.com/news/articles/2026-09-10/moonshot-secretly-routed-user-requests-through-claude-anthropic-says",
-      "source": "Hacker News - Claude",
-      "category": "Novidade",
-      "weight": 5,
-      "published": "2026-09-10T18:07:08+00:00"
-    },
-    {
-      "id": "f7d9dd9a8831",
-      "title": "I made a free MCP server so your Claude can read Claude/Anthropic news and RAG",
-      "summary": "Article URL: https://claudenews.online Comments URL: https://news.ycombinator.com/item?id=48630389 Points: 3 # Comments: 0",
-      "url": "https://claudenews.online",
-      "source": "Hacker News - Claude",
+      "id": "43ee9a22f736",
+      "title": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
+      "summary": "Cut outbound spend 95% vs an $8,300/mo US SDR. Inside the 5-layer Claude, Clay, and MCP stack hitting 10.7%+ replies, with config, 6 prompts, and P&L.",
+      "url": "https://www.the-ai-corner.com/p/ai-gtm-engineer-playbook-claude-clay-mcp-outbound-2027",
+      "source": "The AI Corner",
       "category": "MCP",
-      "weight": 5,
-      "published": "2026-06-22T14:11:53+00:00"
+      "weight": 7,
+      "published": "2026-12-26T14:50:30+00:00"
+    },
+    {
+      "id": "5f2d23e1e6bb",
+      "title": "Anthropic Runs 43,000 AI Agents Internally. One Team Asked Permission 61,435 Times in a Day.",
+      "summary": "Anthropic's 8 month data and UC Berkeley's 5x Harness Tax study show why 1 stronger model beats 4 agents and where extra spend actually pays off.",
+      "url": "https://www.the-ai-corner.com/p/anthropic-43000-ai-agents-harness-tax-playbook",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-23T17:37:28+00:00"
     }
   ]
 }
