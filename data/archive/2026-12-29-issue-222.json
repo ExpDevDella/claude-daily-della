@@ -1,0 +1,128 @@
+{
+  "issue": 222,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:35:50.231119-03:00",
+  "items": [
+    {
+      "id": "744102fd44d5",
+      "title": "The latest from our biology team",
+      "summary": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com.…",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:24:23+00:00",
+      "featured": true
+    },
+    {
+      "id": "5c896f4badc7",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for…",
+      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-17T17:12:59+00:00"
+    },
+    {
+      "id": "c0570fb561b4",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts.…",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "source": "YouTube - Anthropic",
+      "category": "Video",
+      "weight": 9,
+      "published": "2026-12-16T15:38:16+00:00"
+    },
+    {
+      "id": "4b94d47f4327",
+      "title": "Claude Umber Finch — Was Your Account in Anthropic’s Test?",
+      "summary": "Found an Umber Finch file? Check which Claude accounts were in scope, what Anthropic collected and which desktop update removes the code on your release channel.",
+      "url": "https://claudeai.dev/blog/anthropic-umber-finch/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "id": "81b44826dbce",
+      "title": "Claude Code Bug Prevention Results — What 30–40% Means",
+      "summary": "Boris Cherny reported 30–40% on past bugs. See why 90% was the target, what happened in a 120-bug test, and which regressions your new CI checks actually catch.",
+      "url": "https://claudeai.dev/blog/claude-code-bug-prevention-results/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "id": "8109a3594f22",
+      "title": "How to Use Claude 3D Builds — 10 Prompts and a Printable Fit Test",
+      "summary": "Open Claude 3D Builds, model a card stand, and check the fit with a downloadable STL. Includes 10 prompts, plan pricing, and when to export 3MF or STEP.",
+      "url": "https://claudeai.dev/blog/claude-3d-builds/",
+      "source": "claudeai.dev Blog",
+      "category": "Dica",
+      "weight": 8,
+      "published": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "id": "fa96761a5dd1",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr review round 2",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr review round 2 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/f1278b679c7ed6784542c8da2f566423b7e7c4f2",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T22:31:49+00:00"
+    },
+    {
+      "id": "fce4c5d455b3",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr review findings",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr review findings Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/b936de8df09a1a88162399dc2faf5c7e68cf82d1",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T22:22:08+00:00"
+    },
+    {
+      "id": "f4ec51d12c71",
+      "title": "fix(git): GHSA-wmqp-mjqx-wrvr",
+      "summary": "fix(git): GHSA-wmqp-mjqx-wrvr Co-Authored-By: Claude Opus 5.6 &lt;noreply@anthropic.com&gt; Signed-off-by: cliffhall &lt;cliff@futurescale.com&gt;",
+      "url": "https://github.com/modelcontextprotocol/servers/commit/f026f78705eb5c4e5cac725d157a55148d51cd9c",
+      "source": "GitHub - Anthropic MCP Servers",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2026-12-25T21:58:22+00:00"
+    },
+    {
+      "id": "ea7f9b5e1e3a",
+      "title": "Claude Code's Creator Says 1 Engineer Does the Work of 10 to 100. Here Are the 10 Lessons Behind It.",
+      "summary": "A team that deletes its own prompts, lets Claude approve Claude's code, and answers to a creator who stopped reading that code about 6 months ago.",
+      "url": "https://www.the-ai-corner.com/p/claude-code-boris-cherny-lessons",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-29T17:04:38+00:00"
+    },
+    {
+      "id": "43ee9a22f736",
+      "title": "The $409/Month AI GTM Engineer: How to Wire Claude, Clay, and MCP Into an Outbound Revenue Engine",
+      "summary": "Cut outbound spend 95% vs an $8,300/mo US SDR. Inside the 5-layer Claude, Clay, and MCP stack hitting 10.7%+ replies, with config, 6 prompts, and P&L.",
+      "url": "https://www.the-ai-corner.com/p/ai-gtm-engineer-playbook-claude-clay-mcp-outbound-2027",
+      "source": "The AI Corner",
+      "category": "MCP",
+      "weight": 7,
+      "published": "2026-12-26T14:50:30+00:00"
+    },
+    {
+      "id": "5f2d23e1e6bb",
+      "title": "Anthropic Runs 43,000 AI Agents Internally. One Team Asked Permission 61,435 Times in a Day.",
+      "summary": "Anthropic's 8 month data and UC Berkeley's 5x Harness Tax study show why 1 stronger model beats 4 agents and where extra spend actually pays off.",
+      "url": "https://www.the-ai-corner.com/p/anthropic-43000-ai-agents-harness-tax-playbook",
+      "source": "The AI Corner",
+      "category": "Dica",
+      "weight": 7,
+      "published": "2026-12-23T17:37:28+00:00"
+    }
+  ]
+}
