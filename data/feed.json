@@ -1,7 +1,7 @@
 {
-  "issue": 224,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T16:29:02.453665-03:00",
+  "issue": 225,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:26:51.630010-03:00",
   "items": [
     {
       "id": "744102fd44d5",
@@ -35,6 +35,26 @@
       "published": "2026-12-16T15:38:16+00:00"
     },
     {
+      "id": "5f4fd64c7ba8",
+      "title": "Claude Desktop reminders on 3P — Resume the same task later",
+      "summary": "Claude Desktop 20.12914.0 adds reminders inside local tasks on third-party deployments. Try a two-minute check, see what can delay it and compare scheduled runs.",
+      "url": "https://claudeai.dev/blog/claude-desktop-task-reminders/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "id": "008c62cce6b1",
+      "title": "Grok 5 vs Claude Opus 5.6 — Which costs less to code with?",
+      "summary": "Grok 5 Beta leads on Cursor CodeBench, while Opus 5.6 wins on terminal tasks. Compare High and Max costs, the 256k price jump and a pagination bug you can test.",
+      "url": "https://claudeai.dev/blog/grok-5-vs-claude-opus-5-6/",
+      "source": "claudeai.dev Blog",
+      "category": "Novidade",
+      "weight": 8,
+      "published": "2027-01-01T00:00:00+00:00"
+    },
+    {
       "id": "4b94d47f4327",
       "title": "Claude Umber Finch — Was Your Account in Anthropic’s Test?",
       "summary": "Found an Umber Finch file? Check which Claude accounts were in scope, what Anthropic collected and which desktop update removes the code on your release channel.",
@@ -43,26 +63,6 @@
       "category": "Novidade",
       "weight": 8,
       "published": "2026-12-29T14:30:00+00:00"
-    },
-    {
-      "id": "81b44826dbce",
-      "title": "Claude Code Bug Prevention Results — What 30–40% Means",
-      "summary": "Boris Cherny reported 30–40% on past bugs. See why 90% was the target, what happened in a 120-bug test, and which regressions your new CI checks actually catch.",
-      "url": "https://claudeai.dev/blog/claude-code-bug-prevention-results/",
-      "source": "claudeai.dev Blog",
-      "category": "Novidade",
-      "weight": 8,
-      "published": "2026-12-29T00:00:00+00:00"
-    },
-    {
-      "id": "8109a3594f22",
-      "title": "How to Use Claude 3D Builds — 10 Prompts and a Printable Fit Test",
-      "summary": "Open Claude 3D Builds, model a card stand, and check the fit with a downloadable STL. Includes 10 prompts, plan pricing, and when to export 3MF or STEP.",
-      "url": "https://claudeai.dev/blog/claude-3d-builds/",
-      "source": "claudeai.dev Blog",
-      "category": "Dica",
-      "weight": 8,
-      "published": "2026-12-27T00:00:00+00:00"
     },
     {
       "id": "fa96761a5dd1",
@@ -95,6 +95,16 @@
       "published": "2026-12-25T21:58:22+00:00"
     },
     {
+      "id": "6a281486eac4",
+      "title": "The 2027 Claude Projects Playbook: Reclaim 8 Hours a Week Running Parallel Cloud Agents Across Google Workspace, Slack, and Linear",
+      "summary": "72% of founders and operators lose 4+ hours a week to AI admin work. Here are 4 Claude Projects blueprints wired to Gmail, Drive, Slack and Linear.",
+      "url": "https://www.the-ai-corner.com/p/claude-projects-playbook-google-workspace-mcp-2027",
+      "source": "The AI Corner",
+      "category": "MCP",
+      "weight": 7,
+      "published": "2027-01-01T15:35:33+00:00"
+    },
+    {
       "id": "eb5aa606d201",
       "title": "The Claude Executive Deck System: How to Engineer Board-Ready Consulting Slides (With Code, Skills, and Visual QA)",
       "summary": "Why prompt-based AI decks fail in the boardroom, plus the 5-stage Claude pipeline, copy-paste SKILL.md, and 15-point visual QA loop for editable slides.",
@@ -105,24 +115,14 @@
       "published": "2026-12-31T17:42:29+00:00"
     },
     {
-      "id": "2798b8f4d0a2",
-      "title": "The 2027 SaaS Replacement Playbook: Cut $24,802/Year in Software Seats Using Claude, Agent Skills, and MCP",
-      "summary": "47% of AI decision makers cut paid software in the past year. Here is the audit, Cut vs. Keep matrix, 5 SKILL.md files and 30-day sprint for 2027.",
-      "url": "https://www.the-ai-corner.com/p/2027-saas-replacement-playbook-claude-agent-skills-mcp",
-      "source": "The AI Corner",
-      "category": "MCP",
-      "weight": 7,
-      "published": "2026-12-30T16:38:30+00:00"
-    },
-    {
-      "id": "ea7f9b5e1e3a",
-      "title": "Claude Code's Creator Says 1 Engineer Does the Work of 10 to 100. Here Are the 10 Lessons Behind It.",
-      "summary": "A team that deletes its own prompts, lets Claude approve Claude's code, and answers to a creator who stopped reading that code about 6 months ago.",
-      "url": "https://www.the-ai-corner.com/p/claude-code-boris-cherny-lessons",
-      "source": "The AI Corner",
-      "category": "Dica",
-      "weight": 7,
-      "published": "2026-12-29T17:04:38+00:00"
+      "id": "ea8d24e49704",
+      "title": "docs: 2026-11 更新——补录最新模型与官方提示指南",
+      "summary": "docs: 2026-11 更新——补录最新模型与官方提示指南 依据各家官方文档与公告（核对日期 2026-11-14）补充 9–11 月发布的模型、接口变化与对写提示词的影响，保留原有内容。 Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;",
+      "url": "https://github.com/langgptai/awesome-claude-prompts/commit/c9cac9ec7bd71bfa1d1ea3f9e94bd5dc1e348682",
+      "source": "GitHub - Awesome Claude Prompts",
+      "category": "Novidade",
+      "weight": 5,
+      "published": "2026-11-14T04:23:22+00:00"
     }
   ]
 }
